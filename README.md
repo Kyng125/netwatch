@@ -1,6 +1,6 @@
 # Netwatch — Cloud-Based Network Monitoring System for a Small Organisation
 
-HND Computer Science (NCC) project, Yaba College of Technology — Osamhanze Wisdom,
+HND Computer Technology (NCC) project, Yaba College of Technology — Osamhanze Wisdom,
 Abdulrauf Ridwan Akande, Olajide Samuel. Supervisor: Dr. Mrs. Akinade A. O.
 
 Netwatch registers network devices, checks them on a schedule (ICMP ping, with optional
