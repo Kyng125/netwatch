@@ -2,7 +2,7 @@
 
 Source: *Design and Implementation of a Cloud-Based Network Monitoring System for a
 Small Organisation* (Osamhanze Wisdom, Abdulrauf Ridwan Akande, Olajide Samuel —
-Yaba College of Technology, HND Computer Science, July 2026). Supervisor: Dr. Mrs. Akinade A. O.
+Yaba College of Technology, HND Computer Technology, July 2026). Supervisor: Dr. Mrs. Akinade A. O.
 
 > **Note on the report.** Section 3.5.1 *Functional Requirements* has a heading and a
 > List-of-Tables entry (Table 3.2) but the table itself is missing from the PDF. The
